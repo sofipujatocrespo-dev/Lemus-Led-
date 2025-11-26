@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Lemus LED</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!--Empieza Menú-->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-success">
+      <div class="container-fluid">
+        <div class="logo"><img src="img/logo.png" class="logo-img" style="width: 50px; height: 50px;"></div>
+        <a class="navbar-brand" href="#"><img src="" width="100px"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+            <li class="nav-item">
+              <a class="nav-link active" href="#descripcion">Descripción</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="#componentes">Componentes</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="#procedimiento">Procedimiento</a>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!--Termina Menú-->
+
+  <center><img src="img/LUCES LED.png" style="height:600px;margin-top: 10px;"></center>
+
+  <!--Empieza Carrusel img-->
+  <section class="carrusel" style="padding-top:0;">
+    <div class="imagenes">
+      <div class="imagen-item"><img src="img/img_carrusel_principal/foto1.jpeg" alt="Imagen 1"></div>
+      <div class="imagen-item"><img src="img/img_carrusel_principal/foto2.jpg" alt="Imagen 2"></div>
+      <div class="imagen-item"><img src="img/img_carrusel_principal/foto3.jpg" alt="Imagen 3"></div>
+      <div class="imagen-item"><img src="img/img_carrusel_principal/foto4.jpeg" alt="Imagen 4"></div>
+      <div class="imagen-item"><img src="img/img_carrusel_principal/foto5.jpg" alt="Imagen 5"></div>
+
+      <!-- Copia para loop infinito -->
+      <div class="imagen-item"><img src="img/img_carrusel_principal/foto1.jpeg" alt="Imagen 1"></div>
+      <div class="imagen-item"><img src="img/img_carrusel_principal/foto2.jpg" alt="Imagen 2"></div>
+      <div class="imagen-item"><img src="img/img_carrusel_principal/foto3.jpg" alt="Imagen 3"></div>
+      <div class="imagen-item"><img src="img/img_carrusel_principal/foto4.jpeg" alt="Imagen 4"></div>
+      <div class="imagen-item"><img src="img/img_carrusel_principal/foto5.jpg" alt="Imagen 5"></div>
+    </div>
+  </section>
+  <!-- FINAL CARRUSEL -->
+
+  <!--Empieza la descripción-->
+  <center>
+    <section id="descripcion">
+    <section class="descripcion">
+
+      <div class="container">
+        <p style="color: #fff;">El proyecto LumusLed es un proyecto realizado por alumnos de la escuela 746 "Arte",
+          que busca fomentar el aprendizaje en la electrónica y en la programación por medio de un sistema donde se
+          integra hardware y software para poder manejar la luz de practica y eficiente.
+          Programamos primero una lampara para a posterior diseñar una interfaz intuitiva donde se pueda manejar la luz
+          a distancia por medio de bluetooth.</p>
+      </div>
+
+    </section>
+    </section>
+  </center>
+  <!--Termina la descripción-->
+
+  <!--Empieza Cards de componentes-->
+  <section id="componentes" class="container my-5">
+
+    <center><img src="img/COMPONENTES.png" style="height:500px;margin-top: 10px;"></center>
+
+    <!-- Fila 1: 3 cards -->
+    <div class="row justify-content-center g-4">
+
+      <div class="col-md-4 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="img/foto modulo bluetooth.jpg" class="card-img-top" alt="Imagen 1"
+            style="height:250px; object-fit:cover;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Módulo bluetooth</h5>
+            <p class="card-text">Es el que permite la comunicación inalámbrica entre el Arduino y una aplicación o
+              interfaz en el celular o computadora.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="img/foto arduino.jpg" class="card-img-top" alt="Imagen 2" style="height:250px; object-fit:cover;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Placa Arduino</h5>
+            <p class="card-text">Es un microcontrolador el cual es la parte mas importantes ya que es la parte
+              fundamental para pode programar y controlar los diferentes componentes.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="img/foto modulo relay.jpg" class="card-img-top" alt="Imagen 3"
+            style="height:250px; object-fit:cover;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Módulo Relay</h5>
+            <p class="card-text">Funciona como interruptor, así permitiendo prender y apagar la lámpara desde el sistema
+              electrónico.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Fila 2: 2 cards -->
+    <div class="row justify-content-center g-4 mt-3">
+
+      <div class="col-md-4 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="img/lampara.jpeg" class="card-img-top" alt="Imagen 4"
+            style="height:250px; object-fit:cover;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Lámpara</h5>
+            <p class="card-text">Es el componente que brinda la iluminación y se encuentra controlado por medio del sistema.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="img/enchufe.jpeg" class="card-img-top" alt="Imagen 5"
+            style="height:250px; object-fit:cover;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Enchufe</h5>
+            <p class="card-text">Es el que suministra la energía eléctrica necesaria para que el sistema pueda
+              funcionar.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Fila 3: 2 cards -->
+    <div class="row justify-content-center g-4 mt-3">
+
+      <div class="col-md-4 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="img/foto cable usb.jpg" class="card-img-top" alt="Imagen 6" style="height:250px; object-fit:cover;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Cable USB</h5>
+            <p class="card-text"> Es el que se usa para conectar el Arduino a la computadora y poder cargar el programa.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="img/foto cables.jpg" class="card-img-top" alt="Imagen 7" style="height:250px; object-fit:cover;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Cables Jumper</h5>
+            <p class="card-text">Se usan para poder hacer las conexiones entre los módulos, la placa y otros elementos
+              del circuito.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+  <!--Terminan Cards-->
+
+  <center><img src="img/PROCEDIMIENTO.png" style="height:500px;margin-top: 10px;"></center>
+
+<!--Empieza Carrusel de Procedimiento-->
+<section id="procedimiento" class="Procedimiento" style="margin: 200px; margin-top: 0; margin-bottom: 0;">
+  <div id="carouselExampleControlsNoTouching" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/componentes img/procedimiento1.png" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="img/componentes img/procedimiento2.png" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="img/componentes img/procedimiento3.png" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="img/componentes img/procedimiento4.png" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="img/componentes img/procedimiento5.png" class="d-block w-100" alt="...">
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControlsNoTouching"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControlsNoTouching"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+<!--Termina Carrusel-->
+
+<!--Flyer--> <section class="feria"> <center><img src="img/feria robotica.png" style="width: 500px; height: 800px;"></center> </section> <!--Termina-->
+
+  <!--Empieza el footer-->
+  <footer style="width:100%; height: 100px;">
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+      <div class="container">
+        <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+          <div class="col-md-4 d-flex align-items-center">
+
+            <span class="mb-3 mb-md-0 text-muted-derechos" style="color: #fff;">&copy; Vara, Pujato, Acosta y Maliqueo
+              2025 </span>
+
+          </div>
+        </footer>
+      </div>
+  </footer>
+  <!--Fin del footer-->
+
+  <!-- Botón para volver arriba -->
+<button id="btnSubir" title="Volver arriba">
+  ↑
+</button>
+
+<script>
+  // Mostrar el botón cuando el usuario baja
+  window.onscroll = function() {
+    const boton = document.getElementById("btnSubir");
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+      boton.style.display = "block";
+    } else {
+      boton.style.display = "none";
+    }
+  };
+
+  // Volver arriba suavemente al hacer clic
+  document.getElementById("btnSubir").addEventListener("click", function() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
